@@ -163,7 +163,7 @@ function startTimer() {
     state.timeLeft--;
 
     // ✅ auto-next only after -3 minutes
-    if (state.timeLeft <= -180) {
+    if (state.timeLeft <= -1800000) {
       nextQuestion();
       return;
     }
